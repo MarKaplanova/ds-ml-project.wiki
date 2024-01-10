@@ -5,7 +5,10 @@
 
 In features train data: 
 * 5 columns for target: ['target', 'target_min', 'target_max', 'target_variance', 'target_count']
-* 77 features (identical in data)
+* 77 features (identical in data): 
+> * 3 variable for place & date
+> * 6 weather related variables
+> * 68
 
 # Distributions
 
