@@ -8,7 +8,7 @@ In features train data:
 * 77 features (identical in data): 
 > * 3 variable for place & date
 > * 6 weather related variables
-> * 68
+> * 68 pollutant related features
 
 # Distributions
 
