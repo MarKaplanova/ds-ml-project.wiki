@@ -8,3 +8,5 @@
 
 * **What do the different variables for each pollutant mean? (azimuth, zenith etc.)**
 
+* **Confirm that there are no places with 0 observarions per pollutant apart from 5IUK9TG for CH4** 
+
