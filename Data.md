@@ -11,6 +11,9 @@ In features train data:
 > * 68 pollutant related features
 >> * each pollutant has a set of variables
 
+* we have 340 cities for a maximum of 3 months (january to march of 2020)
+
+* not all cities appear in the dataset for every day. Noobs per city range between 3 and 94.
 
 # Missing values
 ## Weather data
