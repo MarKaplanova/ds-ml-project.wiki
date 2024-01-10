@@ -16,6 +16,13 @@ In features train data:
 * not all cities appear in the dataset for every day. Noobs per city range between 3 and 94.
 
 ## Features in Data
+* Place ID
+* Date
+* Target
+* Precipitation
+* Humidity
+* Temperature
+* Wind
 * NO2 (Nitrogen dioxide)
 * 03
 * CO (Carbon monoxide)
