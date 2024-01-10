@@ -17,7 +17,6 @@ _Both PM2.5 and PM10 can be inhaled, with some depositing throughout the airways
 _For PM2.5, short-term exposures (up to 24-hours duration) have been associated with premature mortality, increased hospital admissions for heart or lung causes, acute and chronic bronchitis, asthma attacks, emergency room visits, respiratory symptoms, and restricted activity days. These adverse health effects have been reported primarily in infants, children, and older adults with preexisting heart or lung diseases._
 
 **LONG TERM EFFECTS** 
-_ Long-term (months to years) exposure to PM2.5 has been linked to premature death, particularly in people who have chronic heart or lung diseases, and reduced lung function growth in children._ 
+_Long-term (months to years) exposure to PM2.5 has been linked to premature death, particularly in people who have chronic heart or lung diseases, and reduced lung function growth in children._ 
 
-*
 
