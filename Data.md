@@ -15,6 +15,9 @@ In features train data:
 
 * not all cities appear in the dataset for every day. Noobs per city range between 3 and 94.
 
+## Features in Data
+
+
 # Missing values
 ## Weather data
 No missing values
