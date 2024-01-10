@@ -62,10 +62,51 @@ In features train data:
 > * solar zenith
 * CO H2O
 * HCHO (Formaldehyde)
+> * slant (number density)
+> * cloud fraction
+> * sensor azimuth
+> * sensor zenith
+> * solar azimuth
+> * solar zenith
+> * tropopause (number density)
+> * tropopause (number density amf)
 * Cloud
+> * base height
+> * base pressure
+> * fraction
+> * optical depth
+> * top height
+> * top pressure
+> * sensor azimuth
+> * sensor zenith
+> * solar azimuth
+> * solar zenith
+> * surface albedo
 * AER
+> * absorbing aerosol
+> * sensor altitude
+> * sensor azimuth
+> * sensor zenith
+> * solar azimuth
+> * solar zenith
 * SO2 (Sulfur dioxide)
+> * number density
+> * number density amf
+> * slant number density
+> * absorbing aerosol 
+> * cloud fraction
+> * sensor azimuth
+> * sensor zenith
+> * solar azimuth
+> * solar zenith
 * CH4 (Methan)
+> * volume mixing ratio dry air
+> * aerosol height 
+> * aerosol optical depth
+> * sensor azimuth
+> * sensor zenith
+> * solar azimuth
+> * solar zenith
 
 # Missing values
 ## Weather data
