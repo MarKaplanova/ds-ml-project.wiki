@@ -24,6 +24,7 @@ In features train data:
 > * max
 > * variance
 > * count
+### Global Forecast System
 * Precipitation
 * Humidity
 > * relative
@@ -32,6 +33,7 @@ In features train data:
 * Wind
 > * U
 > * V (Velocity)
+### Sentinel 5P Satellite
 * NO2 (Nitrogen dioxide)
 > * number density
 > * slant (number density)
