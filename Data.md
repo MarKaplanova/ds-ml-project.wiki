@@ -37,7 +37,7 @@ In features train data:
 No missing values
 
 ## Pollution data
-Many missing values, equal number by pollutant
+
 
 # Distributions
 
