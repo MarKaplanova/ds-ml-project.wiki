@@ -9,7 +9,15 @@ In features train data:
 > * 3 variable for place & date
 > * 6 weather related variables
 > * 68 pollutant related features
+>> * each pollutant has a set of variables
+
+
+# Missing values
+## Weather data
+No missing values
+
+## Pollution data
+Many missing values, equal number by pollutant
 
 # Distributions
 
-# Missing values
