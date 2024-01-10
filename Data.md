@@ -19,13 +19,48 @@ In features train data:
 * Place ID
 * Date
 * Target
+> * min
+> * max
+> * variance
+> * count
 * Precipitation
 * Humidity
+> * relative
+> * specific
 * Temperature
 * Wind
+> * U
+> * V (Velocity)
 * NO2 (Nitrogen dioxide)
-* 03
+> * number density
+> * slant (number density)
+> * absorbing aerosol
+> * cloud fraction
+> * sensor altitude
+> * sensor azimuth
+> * sensor zenith
+> * solar azimuth
+> * solar zenith
+> * stratospheric (number density)
+> * tropopause pressure
+> * tropopause (number density)
+* O3 (Stratospheric ozone)
+> * number density
+> * effective temp
+> * cloud fraction
+> * sensor azimuth
+> * sensor zenith
+> * solar azimuth
+> * solar zenith
 * CO (Carbon monoxide)
+> * number density
+> * cloud height
+> * sensor altitude
+> * sensor azimuth
+> * sensor zenith
+> * solar azimuth
+> * solar zenith
+* CO H2O
 * HCHO (Formaldehyde)
 * Cloud
 * AER
