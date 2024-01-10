@@ -16,14 +16,14 @@ In features train data:
 * not all cities appear in the dataset for every day. Noobs per city range between 3 and 94.
 
 ## Features in Data
-###NO2 (Nitrogen dioxide)
-###03
-###CO (Carbon monoxide)
-###HCHO (Formaldehyde)
-###Cloud
-###AER
-###SO2 (Sulfur dioxide)
-###CH4 (Methan)
+* NO2 (Nitrogen dioxide)
+* 03
+* CO (Carbon monoxide)
+* HCHO (Formaldehyde)
+* Cloud
+* AER
+* SO2 (Sulfur dioxide)
+* CH4 (Methan)
 
 # Missing values
 ## Weather data
