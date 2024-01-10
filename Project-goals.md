@@ -1,6 +1,8 @@
 # Goal
 Predict the PM2.5 concentration for every day in every city
 
+This is a **regression** problem!
+
 # Data
 1. **Target**: PM2.5 from ground-based quality sensors
 1. **Features - weather**: weather data from Global Forecasting System (GFS)
