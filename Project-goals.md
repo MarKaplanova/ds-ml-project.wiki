@@ -20,3 +20,12 @@ _For PM2.5, short-term exposures (up to 24-hours duration) have been associated 
 _Long-term (months to years) exposure to PM2.5 has been linked to premature death, particularly in people who have chronic heart or lung diseases, and reduced lung function growth in children._ 
 
 
+# Where does PM2.5 come from? 
+
+* from the [EPA](https://www.epa.gov/pm-pollution/particulate-matter-pm-basics):
+
+_These particles come in many sizes and shapes and can be made up of hundreds of different chemicals.
+
+Some are emitted directly from a source, such as construction sites, unpaved roads, fields, smokestacks or fires.
+
+Most particles form in the atmosphere as a result of complex reactions of chemicals such as sulfur dioxide and nitrogen oxides, which are pollutants emitted from power plants, industries and automobiles.)
