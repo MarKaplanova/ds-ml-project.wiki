@@ -5,7 +5,7 @@
 
 In features train data: 
 * 5 columns for target: ['target', 'target_min', 'target_max', 'target_variance', 'target_count']
-* 77 features (identical in <test> data
+* 77 features (identical in data)
 
 # Distributions
 
