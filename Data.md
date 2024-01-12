@@ -48,8 +48,8 @@ In features train data:
 > * U : velocity toward east (+ from west, - from east)
 > * V : velocity toward north
 
-*Target concentration mostly negative correlated with these features
-*Suggestion : Relative humidity, Temperature, both wind
+* *Target concentration mostly negative correlated with these features*
+*Suggestion : Relative humidity, Temperature, both wind*
 
 ### Sentinel 5P Satellite
 * NO2 (Nitrogen dioxide)
@@ -57,7 +57,7 @@ In features train data:
 > * slant (number density)
 > * absorbing aerosol
 > * cloud fraction
-> * ~sensor altitude
+> * ~sensor altitude~
 > * sensor azimuth
 > * sensor zenith
 > * solar azimuth
