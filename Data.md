@@ -49,6 +49,7 @@ In features train data:
 > * V : velocity toward north
 
 * *Target concentration mostly negative correlated with these features*
+
 *Suggestion : Relative humidity, Temperature, both wind*
 
 ### Sentinel 5P Satellite
@@ -68,7 +69,8 @@ In features train data:
 
 * *Max tropospheric density much higher than stratospheric and much likely correlated to NO number density*
 * *Though tropospheric NO2 is our point of interest but it has 6520 more data missing compared to number density*
-* *Suggestion : Number density*
+
+*Suggestion : Number density*
 
 * O3 (Stratospheric ozone) (Missing values : 283)
 > * number density : Total atmospheric column of O3 between the surface and the top of atmosphere (mol/m^2)
@@ -83,7 +85,8 @@ In features train data:
 * *Higher temperatures are generally associated with higher ozone levels*
 * *PM2.5 and O3 exhibit a nonlinear relationship such that O3 increases with PM2.5 at low to moderate 24 h PM2.5*
 * *Ozone may contribute to the formation or transformation cfertain aerosols, including PM2.5*
-* *Suggestion : number density*
+
+*Suggestion : number density*
 
 * CO (Carbon monoxide) (Missing Values: 5423)
 > * number density : CO column density (mol/m^2)
@@ -100,7 +103,7 @@ In features train data:
 * *Water vapor concentration can lead to the condensation of water droplets, forming clouds*
 * *Cloud height influence distribution of water vapor and can affect the transport and dispersion of pollutants*
 
-* *Suggestion : number of density*
+*Suggestion : number of density*
 
 * HCHO (Formaldehyde) (Missing Values : 7425)
 > * slant (number density) : HCHO slant column number density.
@@ -112,7 +115,7 @@ In features train data:
 > * tropospheric (number density) : Tropospheric HCHO column number density.
 > * tropospheric (number density amf) : Tropospheric air mass factor.
 
-* *Suggestion : Tropospheric density*
+*Suggestion : Tropospheric density*
 
 * Cloud (Missing Values : 1522)
 > * base height : Cloud base height
@@ -133,7 +136,8 @@ In features train data:
 * *High cloud cover and low cloud bases may trap pollutants*
 * *Surface albedo refers to the reflectivity of clouds, representing the fraction of sunlight that is reflected back into space*
 * *High PM2.5 levels may lead to reduced visibility and altered light absorption properties*
-* *Suggestion : top pressure, top height(?), cloud fraction, surface albedo (?)*
+
+*Suggestion : top pressure, top height(?), cloud fraction, surface albedo (?)*
 
 * AER
 > * absorbing aerosol : A measure of the prevalence of aerosols in the atmosphere.
@@ -158,7 +162,8 @@ In features train data:
 > * ~solar zenith~
 
 * *There might be strong correlation if both pollutants share common sources, such as certain industrial processes*
-* *Suggestion : slant number density, absorbing aerosol(?check)*
+
+*Suggestion : slant number density, absorbing aerosol(?check)*
 
 * CH4 (Methan) (Missing Values : 24765)
 > * volume mixing ratio dry air : Column-averaged dry air mixing ratio of methane, as parts-per-billion (Mol fraction)
@@ -172,7 +177,8 @@ In features train data:
 * *Might not show strong correlation since they often have different sources.*
 * *Strong correlation between volume and aerosol height*
 * *Though target has the best correlation with optical depth 8%*
-* *Suggestion : ???*
+
+*Suggestion : ???*
 
 
 # Missing values
