@@ -16,14 +16,18 @@ In features train data:
 * not all cities appear in the dataset for every day. Noobs per city range between 3 and 94.
 
 ## Features in Data
+* Place ID x Date
 * Place ID
 * Date
+
+*Suggestion : drop Place ID x Date*
+
 ### Ground-based air Quality
-* Target
-> * min
-> * max
-> * variance
-> * count
+* Target (0) : daily mean concentration
+> * min (0) : min concentration
+> * max (0) : max concentration
+> * variance (0) : variance of the readings 
+> * count (0) : total number (count) of sensor readings
 ### Global Forecast System
 * Precipitation
 * Humidity
