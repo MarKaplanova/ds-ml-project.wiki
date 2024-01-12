@@ -16,34 +16,48 @@ In features train data:
 * not all cities appear in the dataset for every day. Noobs per city range between 3 and 94.
 
 ## Features in Data
-* Place ID x Date
-* Place ID
-* Date
+* Place ID x Date (0)
+* Place ID (0)
+* Date (0)
 
-*Suggestion : drop Place ID x Date*
+*Suggestion : Place ID , Date*
 
 ### Ground-based air Quality
-* Target (0) : daily mean concentration
+* Target (0) : daily mean concentration (μg/m^3)
 > * min (0) : min concentration
 > * max (0) : max concentration
 > * variance (0) : variance of the readings 
 > * count (0) : total number (count) of sensor readings
+* *Count value has just 9% correlation with target* 
+* *Unit? retaining the 24- hour fine particle standard of 35 μg/m^3*
+
+
+*Suggestion : Target*
+
 ### Global Forecast System
-* Precipitation
-* Humidity
-> * relative
-> * specific
-* Temperature
-* Wind
-> * U
-> * V (Velocity)
+* Precipitable water (0) : Precipitable water for entire atmosphere (kg/m^2)
+
+* Humidity (0)
+> * relative : Relative humidity 2m above ground (%)
+> * specific : Specific humidity 2m above ground (Mass fraction)
+
+* Temperature (0) : Temperature 2m above ground (C)
+* *Data shows min -34 C and max 37 C*
+
+* Wind (0)
+> * U : velocity toward east (+ from west, - from east)
+> * V : velocity toward north
+
+*Target concentration mostly negative correlated with these features
+*Suggestion : Relative humidity, Temperature, both wind
+
 ### Sentinel 5P Satellite
 * NO2 (Nitrogen dioxide)
 > * number density
 > * slant (number density)
 > * absorbing aerosol
 > * cloud fraction
-> * sensor altitude
+> * ~sensor altitude
 > * sensor azimuth
 > * sensor zenith
 > * solar azimuth
