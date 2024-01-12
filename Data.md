@@ -148,7 +148,8 @@ In features train data:
 > * ~solar zenith~
 
 * *Aerosols are tiny particles. PM2.5 is a type of aerosol.*
-* *Suggestion : absorbing aerosol*
+
+*Suggestion : absorbing aerosol*
 
 * SO2 (Sulfur dioxide) (Missing Values : 7237)
 > * number density
@@ -163,7 +164,7 @@ In features train data:
 
 * *There might be strong correlation if both pollutants share common sources, such as certain industrial processes*
 
-*Suggestion : slant number density, absorbing aerosol(?check)*
+*Suggestion : slant number density, absorbing aerosol
 
 * CH4 (Methan) (Missing Values : 24765)
 > * volume mixing ratio dry air : Column-averaged dry air mixing ratio of methane, as parts-per-billion (Mol fraction)
@@ -174,7 +175,7 @@ In features train data:
 > * ~solar azimuth~
 > * ~solar zenith~
 
-* *Might not show strong correlation since they often have different sources.*
+* *Might not show strong correlation with PM2.5 since they often have different sources.*
 * *Strong correlation between volume and aerosol height*
 * *Though target has the best correlation with optical depth 8%*
 
